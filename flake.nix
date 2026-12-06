@@ -27,7 +27,7 @@
     # and its llm-agents input pins a third. numtide's binary cache is keyed to
     # that pin, so overriding it both breaks builds and loses every cache hit.
     nix-ai = {
-      url = "github:dryvist/nix-ai?ref=v7";
+      url = "github:dryvist/nix-ai?ref=v8";
     };
 
     dryvist-github = {
