@@ -11,7 +11,7 @@ user-level home-manager modules for AI CLI tooling.
   its archival (see [ADR 0001](docs/adr/0001-consolidate-on-nixos-ai.md)):
   `system/`, `ai/`, `secrets/`, `monitoring/`. Every module is behind an
   `enable` flag and off by default; none is wired into the `llm` host yet —
-  that's [issue #8](https://github.com/dryvist/nixos-ai/issues/8), blocked on
+  that's [issue #8](https://github.com/jpe-nix/nixos-ai/issues/8), blocked on
   the cluster-guest hardware node joining.
 - AI-workload system services (vLLM, llama.cpp, model servers) when added
 - GPU stacks (amdgpu/ROCm) at the system layer

@@ -12,7 +12,7 @@
   config = lib.mkIf config.baseline.autoUpgrade.enable {
     system.autoUpgrade = {
       enable = true;
-      flake = "github:dryvist/nixos-ai#${config.networking.hostName}";
+      flake = "github:jpe-nix/nixos-ai#${config.networking.hostName}";
       flags = [
         "--no-update-lock-file"
         "-L"

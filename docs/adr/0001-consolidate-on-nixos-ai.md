@@ -22,10 +22,10 @@ against real hardware.
 
 Consolidate on `nixos-ai`:
 
-- `nixos-ai` PR [#6](https://github.com/dryvist/nixos-ai/pull/6) dropped the
+- `nixos-ai` PR [#6](https://github.com/jpe-nix/nixos-ai/pull/6) dropped the
   NVIDIA/CUDA references from this repo's own docs — the accelerator story
   here is amdgpu/ROCm only.
-- `nixos-ai` PR [#7](https://github.com/dryvist/nixos-ai/pull/7) salvaged
+- `nixos-ai` PR [#7](https://github.com/jpe-nix/nixos-ai/pull/7) salvaged
   `nix-ai-server`'s generic, accelerator-agnostic modules (`system/*`,
   `ai/nix-ld.nix`, `ai/python.nix`, `ai/llama-cpp.nix`,
   `ai/huggingface-cache.nix`, `ai/model-pull.nix`, `secrets/*`,
@@ -38,7 +38,7 @@ Consolidate on `nixos-ai`:
   modules and the bare-metal `ai-server-a` host stub, which never built
   against real hardware).
 - Recreating an AI-workload guest is tracked as
-  [issue #8](https://github.com/dryvist/nixos-ai/issues/8): define a NixOS
+  [issue #8](https://github.com/jpe-nix/nixos-ai/issues/8): define a NixOS
   guest (VM or LXC) on the virtualization cluster, once the new hardware node
   joins, using the modules salvaged in PR #7. Every salvaged module is behind
   `lib.mkEnableOption` and off by default — none is wired into a host yet.

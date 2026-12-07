@@ -30,7 +30,7 @@ Prerequisites:
 Clone the repo onto the target host (typical path is `/etc/nixos`):
 
 ```bash
-sudo git clone https://github.com/dryvist/nixos-ai.git /etc/nixos
+sudo git clone https://github.com/jpe-nix/nixos-ai.git /etc/nixos
 cd /etc/nixos
 ```
 
@@ -72,7 +72,7 @@ Build directly from GitHub without cloning (useful for one-shot testing
 on a fresh host):
 
 ```bash
-sudo nixos-rebuild switch --flake github:dryvist/nixos-ai#llm
+sudo nixos-rebuild switch --flake github:jpe-nix/nixos-ai#llm
 ```
 
 Verify after switch:
