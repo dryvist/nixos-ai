@@ -59,9 +59,9 @@ copy. See `nix/dev-hygiene.nix` in that repo for the canonical source.
 - **Secrets:** `gitleaks` (pinned to v8.x via nixpkgs) — layered on top of
   dev-hygiene as a custom hook in `flake.nix`, since
   `cachix/git-hooks.nix` has no built-in gitleaks hook.
-- **nixpkgs channel:** `nixos-unstable` — keeps `markdownlint-cli2` at a
-  version that supports `MD060` natively; we do not work around stale
-  tooling by disabling rules.
+- **nixpkgs channel:** the shared pins flake's `nixos` input, which tracks
+  NixOS 26.11 stable; keep `MD060` enabled and fix stale tooling rather than
+  disabling rules.
 
 Do NOT commit local copies of `.markdownlint-cli2.{jsonc,yaml}` that drift
 from the dryvist canonical, and do NOT re-introduce leniency rules to

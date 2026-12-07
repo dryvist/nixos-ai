@@ -2,7 +2,9 @@
   description = "NixOS system configurations for AI workloads";
 
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
+    pins.url = "github:jpe-nix/jpe-nix-inputs-pins?ref=v0";
+
+    nixpkgs.follows = "pins/nixos";
 
     sops-nix = {
       url = "github:Mic92/sops-nix";
